@@ -4,6 +4,8 @@ AI student in Minerbio, near Bologna. I build small Python and Flask apps, test 
 
 I am partway through a BSc in Artificial Intelligence at Delta University in Egypt. Coursework covers programming, data structures, databases and SQL, and machine learning, where I have trained and evaluated models. I learn mostly by building something and putting it somewhere real.
 
+I am looking for remote work in AI training and evaluation, data work, or junior Python.
+
 ## Projects
 
 **JobBoard** - job listing aggregator, [code](https://github.com/AhmedWefky19/jobboard). Imports, cleans and de-duplicates job postings from a public API, filters them by keyword, city, company and remote work, and ranks them against a CV with TF-IDF and cosine similarity, showing the keywords behind every score. [Live site](https://jobboard-wy07.onrender.com). 152 automated tests, CI on Ubuntu, Windows and macOS.
