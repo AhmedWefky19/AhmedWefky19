@@ -6,14 +6,11 @@ I am partway through a BSc in Artificial Intelligence at Delta University in Egy
 
 ## Projects
 
-**[JobBoard](https://github.com/AhmedWefky19/jobboard)** - job listing aggregator ([live](https://jobboard-wy07.onrender.com))
-Imports, cleans and de-duplicates job postings from a public API, filters them by keyword, city, company and remote work, and ranks them against a CV with TF-IDF and cosine similarity, showing the keywords behind every score. 152 automated tests and CI on Ubuntu and Windows.
+**JobBoard** - job listing aggregator, [code](https://github.com/AhmedWefky19/jobboard). Imports, cleans and de-duplicates job postings from a public API, filters them by keyword, city, company and remote work, and ranks them against a CV with TF-IDF and cosine similarity, showing the keywords behind every score. [Live site](https://jobboard-wy07.onrender.com). 152 automated tests, CI on Ubuntu, Windows and macOS.
 
-**[ApplyTrack](https://github.com/AhmedWefky19/applytrack)** - job application tracker ([live](https://applytrack-sr6g.onrender.com))
-Keeps every application with the stage it reached and the day to chase it, on a dashboard with response rate, weekly counts and a stage funnel. Accounts with hashed passwords and a CSRF token on every form. 160 automated tests.
+**ApplyTrack** - job application tracker, [code](https://github.com/AhmedWefky19/applytrack). Keeps every application with the stage it reached and the day to chase it, on a dashboard with response rate, weekly counts and a stage funnel. Accounts with hashed passwords and a CSRF token on every form. [Live site](https://applytrack-sr6g.onrender.com). 160 automated tests.
 
-**[Osteria del Pozzo](https://github.com/AhmedWefky19/osteria-del-pozzo)** - restaurant website ([live](https://osteria-del-pozzo.onrender.com))
-Bilingual Italian and English site: menu and opening hours from one data file, a table-request form with rate limiting, and an admin area for editing content and uploading photos.
+**Osteria del Pozzo** - restaurant website, [code](https://github.com/AhmedWefky19/osteria-del-pozzo). Bilingual Italian and English: menu and opening hours from one data file, a table-request form with rate limiting, and an admin area for editing content and uploading photos. [Live site](https://osteria-del-pozzo.onrender.com).
 
 ## Tools I use
 
