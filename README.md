@@ -1,16 +1,21 @@
-## Hi there 👋
+# Ahmed Wefki Elhefnawi
 
-<!--
-**AhmedWefky19/AhmedWefky19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI student in Minerbio, near Bologna. I build small Python and Flask apps, test them, and run them online.
 
-Here are some ideas to get you started:
+I am partway through a BSc in Artificial Intelligence at Delta University in Egypt. Coursework covers programming, data structures, databases and SQL, and machine learning, where I have trained and evaluated models. I learn mostly by building something and putting it somewhere real.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+**[JobBoard](https://github.com/AhmedWefky19/jobboard)** - job listing aggregator ([live](https://jobboard-wy07.onrender.com))
+Imports, cleans and de-duplicates job postings from a public API, filters them by keyword, city, company and remote work, and ranks them against a CV with TF-IDF and cosine similarity, showing the keywords behind every score. 152 automated tests and CI on Ubuntu and Windows.
+
+**[ApplyTrack](https://github.com/AhmedWefky19/applytrack)** - job application tracker ([live](https://applytrack-sr6g.onrender.com))
+Keeps every application with the stage it reached and the day to chase it, on a dashboard with response rate, weekly counts and a stage funnel. Accounts with hashed passwords and a CSRF token on every form. 160 automated tests.
+
+## Tools I use
+
+Python, Flask, SQL and SQLite, scikit-learn, pytest, Git, GitHub Actions, HTML, CSS, JavaScript, C++.
+
+## Elsewhere
+
+LinkedIn: [linkedin.com/in/ahmedwefky19](https://www.linkedin.com/in/ahmedwefky19/)
