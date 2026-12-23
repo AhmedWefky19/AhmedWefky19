@@ -12,6 +12,9 @@ Imports, cleans and de-duplicates job postings from a public API, filters them b
 **[ApplyTrack](https://github.com/AhmedWefky19/applytrack)** - job application tracker ([live](https://applytrack-sr6g.onrender.com))
 Keeps every application with the stage it reached and the day to chase it, on a dashboard with response rate, weekly counts and a stage funnel. Accounts with hashed passwords and a CSRF token on every form. 160 automated tests.
 
+**[Osteria del Pozzo](https://github.com/AhmedWefky19/osteria-del-pozzo)** - restaurant website ([live](https://osteria-del-pozzo.onrender.com))
+Bilingual Italian and English site: menu and opening hours from one data file, a table-request form with rate limiting, and an admin area for editing content and uploading photos.
+
 ## Tools I use
 
 Python, Flask, SQL and SQLite, scikit-learn, pytest, Git, GitHub Actions, HTML, CSS, JavaScript, C++.
